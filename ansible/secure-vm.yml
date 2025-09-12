@@ -1,27 +1,8 @@
 #STEPS TO SECURE VM
-#you can copy clipboard into shell via shift+ins
 
-#create ssh pairs
-#store public key on vm
-#store private key on file on development machine
 #disable password login
 #iptables
 
-##TODO probably wrap this around a bash script to actually get the private key onto the local machine of user
-
-#Create ssh key on client and push to server
-#ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519_easy_selfhosting_vm_key -N "" -C "rsa key pair created with easy-selfhosting script for hardening your vm"
-#ssh-copy-id -i ~/.ssh/id_ed25519_easy_selfhosting_vm_key root@91.98.165.190
-#ssh-add ~/.ssh/id_ed25519_easy_selfhosting_vm_key
-#ssh root@91.98.165.190
-
-#touch ~/.ssh/config
-#vim ~/.ssh/config
-# easy-selfhosting
-Host easy-selfhosting
-        HostName 91.98.165.190
-        User root
-        IdentityFile ~/.ssh/id_ed25519_easy_selfhosting_vm_key
 
 #/etc/ssh/sshd_config
 #append this
