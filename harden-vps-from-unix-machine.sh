@@ -78,7 +78,7 @@ exit 0
 '
 
 touch ~/.ssh/config
-echo "\nHost $NAME\n\tHostName $IP\n\tUser root\n\tIdentityFile ~/.ssh/id_ed25519_$NAME" | cat - >> ~/.ssh/config
+echo "\nHost $NAME\n\tHostName $IP\n\tUser root\n\tIdentityFile ~/.ssh/id_ed25519_$NAME\n\tAddKeysToAgent yes" | cat - >> ~/.ssh/config
 
 printf '%*s\n' "${COLUMNS:-$(tput cols)}" '' | tr ' ' -
 echo "SSH Connection can now be done without password. Just type 'ssh $name in your shell."
