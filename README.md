@@ -15,6 +15,10 @@ git clone https://github.com/yzlaboratory/harden-vps.git
 ./harden-vps/harden-vps-from-unix-machine.sh
 ```
 
+## Important Note
+
+This script uses [ufw-docker](https://github.com/chaifeng/ufw-docker#solving-ufw-and-docker-issues) to configure iptables to work with docker. This changes the ufw rule you need to add when trying to expose a docker port to the outside world. Please read how in the link provided. It is just a oneliner, yet unintuitive. Since you need to supply the docker port, not the host port on the rule.
+
 ## Considerations
 
 Once you use this script, you can only access your server with the local machine used to run this script because of the ssh key. If you want server access from other machines aswell, you can configure this by creating ssh key pairs on another machine and copying the newly generated public key over from your machine that has access with the shh-copy-id utility.
